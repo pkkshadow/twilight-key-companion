@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup><TargetFramework>net8.0-windows</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><RootNamespace>EpitaphLog</RootNamespace><AssemblyName>EpitaphLog</AssemblyName><Version>1.0.1</Version><DebugType>none</DebugType></PropertyGroup>
+<ItemGroup>
+<Reference Include="ChaosGate.Framework"><HintPath>$(ChaosGateFramework)</HintPath><Private>false</Private></Reference>
+<EmbeddedResource Include="*.csv"/>
+<None Update="plugin.json" CopyToOutputDirectory="PreserveNewest"/>
+<Compile Include="../Records.cs"/>
+</ItemGroup>
+</Project>

@@ -1,0 +1,10 @@
+{
+  "InternalName":"EpitaphLog",
+  "Name":"Epitaph Log",
+  "Author":"pkkshadow",
+  "Version":"1.0.1",
+  "Description":"Saves local player stats and records area visits for the Epitaph Log desktop app.",
+  "Assembly":"EpitaphLog.dll",
+  "Tags":["hud","history"],
+  "ApiLevel":18
+}
